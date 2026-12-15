@@ -1,0 +1,18 @@
+{
+  "software_smoke_test": false,
+  "rows": 30000,
+  "defaults": 6636,
+  "default_rate": 0.2212,
+  "train": 18000,
+  "validation": 6000,
+  "test": 6000,
+  "financial_features": 25,
+  "selected_model": "Random Forest",
+  "validation_threshold": 0.27999999999999997,
+  "risk_group_cuts": [
+    0.11256274553131988,
+    0.2034904160423798
+  ],
+  "source_sha256": "45bcf4df62ff2e237a74eb155cabfb4bbbc171219a0637daef44fdad07503dd0",
+  "seed": 42
+}

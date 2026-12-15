@@ -1,0 +1,5 @@
+limit_band,customers,default_rate_pct
+50k-149k,10979,25.2
+150k-299k,9593,16.82
+300k+,5117,13.68
+Under 50k,4311,36.07

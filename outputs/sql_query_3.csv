@@ -1,0 +1,4 @@
+risk_group,customers,default_rate_pct,mean_model_score
+Higher,2000,42.95,0.4394
+Middle,1991,16.02,0.15
+Lower,2009,7.42,0.0721
