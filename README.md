@@ -51,9 +51,7 @@ Results are generated at runtime from the real dataset. No performance numbers a
 
 Dashboard preview (generated on first run):
 
-![Credit risk dashboard](outputs/dashboard_preview.png)
+[Credit risk dashboard]
+<img width="1819" height="1215" alt="dashboard_preview" src="https://github.com/user-attachments/assets/38c16fe5-d108-471e-bedf-e84afda230a6" />
 
- A random split of a single 2005 cohort does not establish future predictive performance. Scores are educational only; never use them to decide credit access or pricing. The subgroup audit is not a fairness certification. Permutation importance is not a causal analysis. The project uses no private bank data.
 
-## Dataset attribution
-Yeh, I. (2009). Default of Credit Card Clients [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C55S3H. CC BY 4.0. Original column names are mapped to readable names and additional financial ratios are calculated. See `data/README.md` for the original download URL.
